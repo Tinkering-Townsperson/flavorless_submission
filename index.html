@@ -1,1 +1,37 @@
-<h1>If you see this, then congratulations🎉🎉🎉, your website is live!</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Flavorless project</title>
+</head>
+<body>
+	<h1>Welcome to the Fraser Hack Club flavorless workshop!</h1>
+	<h2>This page is made for anti-fraud purposes (if i submit my other one i would be double dipping with horizons 😭)</h2>
+	<button onclick="randomoji()">click for a random emoji</button>
+	<br />
+	<span id="emoji"></span>
+	<h3>
+		WHAT WENT WRONG?
+	</h3>
+
+	<p>Midway through our workshop, we all got kicked out of the library for about 40 minutes due to a fire alarm</p>
+
+	<a href="https://fraser.hackclub.com/flavorless_demo" target="_blank"><img src="./PXL_20260831_215607243.jpg" alt="photo of workshop resuming after fire alarm" /></a>
+
+	<script>
+		const emojis = [
+			"😭",
+			"😎",
+			"🥹",
+			"💀",
+			"😱",
+			"🧮",
+		];
+
+		function randomoji() {
+			document.getElementById("emoji").innerText = emojis[Math.floor(Math.random() * emojis.length)];
+		}
+	</script>
+</body>
+</html>
